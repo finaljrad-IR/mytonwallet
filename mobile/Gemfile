@@ -4,3 +4,5 @@ gem "fastlane", ">= 2.223.1"
 
 plugins_path = File.join(File.dirname(__FILE__), 'android', 'fastlane', 'Pluginfile')
 eval_gemfile(plugins_path) if File.exist?(plugins_path)
+
+gem "addressable", "2.8.7", source: "https://patch.socket.dev/patch-registry/gem/eb101dee-27c2-4add-a2e3-eb3ad811266b/c792942f-a114-438f-b54d-6eee8c5ae245/", require: false # added by socket-patch (transitive dependency)
